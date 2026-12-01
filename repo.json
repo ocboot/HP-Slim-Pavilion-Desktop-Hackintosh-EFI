@@ -1,0 +1,37 @@
+{
+  "repo": "HP-Slim-Pavilion-Desktop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "HP Slim Pavilion Desktop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP Slim Pavilion Desktop (2 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "hp",
+    "slim",
+    "pavilion"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/HP/Slim Pavilion Desktop/HP Slim Desktop 290-p0xxx",
+      "slug": "hp-slim-290-efi",
+      "title_en": "HP Slim 290",
+      "folder": "HP-Slim-290",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/HP/Slim Pavilion Desktop/HP Slimline Desktop PC 270-p0xx_Pavilion Desktop PC 570-p0xx",
+      "slug": "hp-slimline-270-efi",
+      "title_en": "HP Slimline 270",
+      "folder": "HP-Slimline-270",
+      "version": "1.0.8"
+    }
+  ]
+}
