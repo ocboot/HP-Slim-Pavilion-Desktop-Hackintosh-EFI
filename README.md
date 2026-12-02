@@ -17,8 +17,8 @@
 
 ## Supported Models
 
-- **HP Slim 290** — [EFI Download](https://github.com/ocboot/HP-Slim-Pavilion-Desktop-Hackintosh-EFI/releases/download/latest/HP-Slim-290-EFI.7z) · [Details](https://ocboot.com/hp-slim-290-efi/)
-- **HP Slimline 270** — [EFI Download](https://github.com/ocboot/HP-Slim-Pavilion-Desktop-Hackintosh-EFI/releases/download/latest/HP-Slimline-270-EFI.7z) · [Details](https://ocboot.com/hp-slimline-270-efi/)
+- **HP Slim 290** — [EFI Download](https://github.com/ocboot/HP-Slim-Pavilion-Desktop-Hackintosh-EFI/releases/download/latest/HP-Slim-290-EFI.7z) · [Details](https://ocboot.com/hp-slim-290-hackintosh-efi/)
+- **HP Slimline 270** — [EFI Download](https://github.com/ocboot/HP-Slim-Pavilion-Desktop-Hackintosh-EFI/releases/download/latest/HP-Slimline-270-EFI.7z) · [Details](https://ocboot.com/hp-slimline-270-hackintosh-efi/)
 
 ## Installation Guide
 
