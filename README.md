@@ -1,40 +1,35 @@
-# HP Slim Pavilion Desktop — OpenCore Hackintosh EFI
+<p align="center">
+  <img src="./cover.webp" alt="HP Slim Pavilion Desktop Hackintosh EFI" width="720" />
+</p>
 
-[![OpenCore](https://img.shields.io/badge/OpenCore-1.0.8-blue.svg)](https://github.com/acidanthera/OpenCorePkg) [![Platform](https://img.shields.io/badge/Platform-Intel-lightgrey.svg)](https://ocboot.com) [![Models](https://img.shields.io/badge/Models-2-green.svg)](https://ocboot.com)
+<h1 align="center">HP Slim Pavilion Desktop — OpenCore EFI</h1>
 
-<!-- Optional: place banner.webp in this _github/ folder and uncomment the line below -->
-<!-- ![Banner](./banner.webp) -->
+<p align="center">
+  <a href="https://github.com/acidanthera/OpenCorePkg"><img src="https://img.shields.io/badge/OpenCore-1.0.8-blue.svg" alt="OpenCore 1.0.8" /></a>
+  <img src="https://img.shields.io/badge/Platform-Intel-lightgrey.svg" alt="Intel" />
+  <a href="https://ocboot.com"><img src="https://img.shields.io/badge/Website-ocboot.com-green.svg" alt="ocboot.com" /></a>
+</p>
 
-Tested OpenCore **1.0.8** EFI configurations for **HP Slim Pavilion Desktop** (Desktop, Intel).
-All configurations are maintained and updated at **[ocboot.com](https://ocboot.com)**.
+<p align="center">
+  OpenCore EFI configurations for <strong>HP Slim Pavilion Desktop</strong> (Desktop, Intel).<br />
+  Full hardware specs, BIOS notes, and installation guides are available on <a href="https://ocboot.com">ocboot.com</a>.
+</p>
 
 ## Supported Models
 
-| Model | CPU | GPU | Verified macOS | Download |
-|---|---|---|---|---|
-| **HP Slim 290** | - | - | macOS | [Download 7z](https://github.com/ocboot/HP-Slim-Pavilion-Desktop-Hackintosh-EFI/releases/download/latest/HP-Slim-290-EFI.7z) · [Details](https://ocboot.com/hp-slim-290-efi/) |
-| **HP Slimline 270** | - | - | macOS | [Download 7z](https://github.com/ocboot/HP-Slim-Pavilion-Desktop-Hackintosh-EFI/releases/download/latest/HP-Slimline-270-EFI.7z) · [Details](https://ocboot.com/hp-slimline-270-efi/) |
+- **HP Slim 290** — [EFI Download](https://github.com/ocboot/HP-Slim-Pavilion-Desktop-Hackintosh-EFI/releases/download/latest/HP-Slim-290-EFI.7z) · [Details](https://ocboot.com/hp-slim-290-efi/)
+- **HP Slimline 270** — [EFI Download](https://github.com/ocboot/HP-Slim-Pavilion-Desktop-Hackintosh-EFI/releases/download/latest/HP-Slimline-270-EFI.7z) · [Details](https://ocboot.com/hp-slimline-270-efi/)
 
-## Model Notes & BIOS Settings
+## Installation Guide
 
-### HP Slim 290
+- Follow the official **[Dortania OpenCore Install Guide](https://dortania.github.io/OpenCore-Install-Guide/)** for USB creation, BIOS configuration, and macOS installation.
+- Remember to generate your own unique SMBIOS (`PlatformInfo -> Generic`) before booting (serial numbers are intentionally cleared).
 
-HP Slim Desktop 290-p0xxx (UHD 630 iGPU-only), supports dual-booting macOS and Windows.
+## Disclaimer
 
-Using direct HDMI output, the iGPU, audio, Ethernet, and USB ports are all fully working. Runs smoothly and reliably for daily workloads such as video editing.
-
-### HP Slimline 270
-
-For HP Slimline Desktop PC 270-p0xx and Pavilion Desktop PC 570-p0xx (7th Gen HD 630 iGPU). Only supports direct HDMI output without adapters.
-
-Also likely compatible with same-platform models such as HP 280 G3 / 282 G3 / 288 G3 (MT or SFF).
+- Shared for **free** for personal learning and technical exchange only. Reselling is strictly prohibited.
+- Always back up important data before modifying your EFI or installing macOS.
 
 ---
 
-## Usage
-
-1. Download the `.7z` archive for your exact model from the **[Releases](https://github.com/ocboot/HP-Slim-Pavilion-Desktop-Hackintosh-EFI/releases)** page.
-2. Generate your own unique SMBIOS (`PlatformInfo -> Generic`) using GenSMBIOS before booting (serial numbers are intentionally cleared).
-3. Refer to the model-specific notes above for BIOS configuration.
-
-Maintained by **[OCBoot](https://ocboot.com)**.
+<p align="center">Maintained by <a href="https://ocboot.com"><strong>OCBoot</strong></a></p>
